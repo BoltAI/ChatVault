@@ -1,0 +1,52 @@
+name: Report a bug
+description: Something in Chat Vault doesn't work
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "**This issue will be public.** Leave out your exports, API keys, license key and private chats."
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Include the exact message if you saw one, and what you expected instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to see it again
+      placeholder: |
+        1. Open…
+        2. Click…
+    validations:
+      required: true
+  - type: input
+    id: app
+    attributes:
+      label: Chat Vault version
+      description: In the menu bar, choose Chat Vault › About Chat Vault.
+      placeholder: 1.0 (14)
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "14.5"
+    validations:
+      required: true
+  - type: dropdown
+    id: chip
+    attributes:
+      label: Mac
+      options: [Apple silicon, Intel, Not sure]
+  - type: dropdown
+    id: source
+    attributes:
+      label: If it's about an import, where are the chats from?
+      options: [ChatGPT, Claude, Claude Code, Mistral, Grok, BoltAI]
+  - type: input
+    id: model
+    attributes:
+      label: If it's about a reply, which model were you using?
